@@ -4,14 +4,13 @@
 %define devname %mklibname freehand -d
 
 Name: libfreehand
-Version: 0.1.2
-Release: 5
-Source0: http://dev-www.libreoffice.org/src/%{name}/libfreehand-%{version}.tar.bz2
+Version: 0.1.4
+Release: 1
+Source0: http://dev-www.libreoffice.org/src/%{name}/libfreehand-%{version}.tar.xz
 Summary: Library providing ability to import Adobe/Macromedia drawings
 URL: https://wiki.documentfoundation.org/DLP/Libraries/libfreehand
 License: MPL 2.0
 Group: System/Libraries
-Patch0: 0001-Add-missing-semicolon-to-fix-build-with-icu-65.1.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
